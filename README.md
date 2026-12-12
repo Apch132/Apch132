@@ -10,6 +10,7 @@
 4. [Featured project](#featured-project)
 5. [Interests](#interests)
 6. [Principles](#principles)
+7. [Support my work](#support-my-work)
 
 ---
 
@@ -94,3 +95,11 @@ An unofficial vibration bridge for WinWing / WinCTRL Orion 2 hardware in Microso
 ---
 
 Thanks for stopping by — feel free to explore my repositories. 👋
+
+---
+
+## Support my work
+
+If you enjoy my work, feel free to buy me a beer! Your support is appreciated, but never expected.
+
+[![Buy me a beer](https://img.shields.io/badge/Buy%20me%20a%20beer-Support-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/apch132)
