@@ -7,7 +7,7 @@
 1. [Who I am](#who-i-am)
 2. [How I build](#how-i-build)
 3. [What I build](#what-i-build)
-4. [Featured project](#featured-project)
+4. [Featured projects](#featured-projects)
 5. [Interests](#interests)
 6. [Principles](#principles)
 7. [Support my work](#support-my-work)
@@ -62,11 +62,21 @@ Every project teaches me something new — not only about software, but about bu
 
 ---
 
-## Featured project
+## Featured projects
 
 **[MSFS Orion Vibration Bridge](https://github.com/Apch132/MSFS-Orion-Vibration-Bridge)** — my first public open-source project.
 
 An unofficial vibration bridge for WinWing / WinCTRL Orion 2 hardware in Microsoft Flight Simulator, built to deepen immersion through real-time haptic feedback.
+
+**[MFDConnect](https://github.com/Apch132/MFDconnect)** — universal tactical multifunction display for Microsoft Flight Simulator 2024.
+
+A native, open-source Windows application that turns compatible WINWING / WINCTRL MFD and D1 hardware into configurable, aircraft-agnostic simulator instruments. It brings together real-time HUD symbology, moving maps, animated engine and systems displays, flight plans, native checklists on compatible aircraft, and customizable physical controls.
+
+Built with C# / .NET 10, WinUI 3 and native x64 SimConnect acquisition.
+
+[![Latest release](https://img.shields.io/github/v/release/Apch132/MFDconnect?label=Release)](https://github.com/Apch132/MFDconnect/releases/latest) [![License](https://img.shields.io/github/license/Apch132/MFDconnect)](https://github.com/Apch132/MFDconnect/blob/main/LICENSE)
+
+[Download MFDConnect](https://github.com/Apch132/MFDconnect/releases/latest) · [Documentation](https://github.com/Apch132/MFDconnect/tree/main/docs)
 
 ---
 
