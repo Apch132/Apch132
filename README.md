@@ -66,7 +66,13 @@ Every project teaches me something new — not only about software, but about bu
 
 **[MSFS Orion Vibration Bridge](https://github.com/Apch132/MSFS-Orion-Vibration-Bridge)** — my first public open-source project.
 
-An unofficial vibration bridge for WinWing / WinCTRL Orion 2 hardware in Microsoft Flight Simulator, built to deepen immersion through real-time haptic feedback.
+An unofficial, aircraft-agnostic haptic feedback bridge for WINWING / WINCTRL Orion 2 joystick and throttle hardware in Microsoft Flight Simulator 2024. The stable release features independent per-device vibration settings, improved engine, ground-roll, touchdown, G-force, stall and helicopter effects, a Desktop Launcher with live HUD, AutoStart and system tray integration, and a lightweight standalone CLI.
+
+Built with TypeScript, Node.js, Tauri and native SimConnect SunRise support. Both Windows executables are standalone, with no separate Node.js installation required.
+
+[![Latest release](https://img.shields.io/github/v/release/Apch132/MSFS-Orion-Vibration-Bridge?label=Release)](https://github.com/Apch132/MSFS-Orion-Vibration-Bridge/releases/latest) [![License](https://img.shields.io/github/license/Apch132/MSFS-Orion-Vibration-Bridge)](https://github.com/Apch132/MSFS-Orion-Vibration-Bridge/blob/main/LICENSE)
+
+[Download Orion Bridge](https://github.com/Apch132/MSFS-Orion-Vibration-Bridge/releases/latest) · [Flightsim.to](https://flightsim.to/addon/121491/orion-bridge-winwing-orion-2-haptic-feedback)
 
 **[MFDConnect](https://github.com/Apch132/MFDconnect)** — universal tactical multifunction display for Microsoft Flight Simulator 2024.
 
